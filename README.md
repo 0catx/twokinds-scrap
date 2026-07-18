@@ -1,4 +1,5 @@
-# Two Kinds Comic Web Scraper
+# Two Kinds Comic Web Scraper (Deprcated)
+> Deprcated Notice: This project is so ass I don't want to touch it :p
 Not sure what to say, does exactly what it says on the tin.
 
 It reaches out to [Two Kinds Keenspot's website](https://twokinds.keenspot.com) then fetches the HTML code and extracts any `<img>` tags and then looks for the site's CDN that hosts the comics it self and finally downloads.
